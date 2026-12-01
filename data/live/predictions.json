@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-11-30T10:27:24+00:00",
- "observation_date": "2026-11-28",
- "target_date": "2026-11-29",
+ "generated_utc": "2026-12-01T04:06:19+00:00",
+ "observation_date": "2026-11-29",
+ "target_date": "2026-11-30",
  "what_this_is": "A machine-learning estimate of the chance of more than 1 mm of rain on the target date, computed from completed observations recorded on the observation date.",
  "not_a_bureau_forecast": true,
  "disclaimer": "This is a model estimate produced by a student project, not a forecast issued by the Bureau of Meteorology. For official forecasts see bom.gov.au.",
@@ -27,15 +27,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -65,15 +71,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -103,15 +115,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -119,15 +137,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -135,15 +159,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -195,15 +225,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -211,15 +247,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -227,15 +269,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -243,15 +291,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -307,15 +361,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -323,16 +383,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
     "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -340,15 +405,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -356,15 +427,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -372,15 +449,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -388,15 +471,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -404,15 +493,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -420,16 +515,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
     "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -437,16 +537,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
     "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -454,15 +559,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -486,15 +597,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -524,16 +641,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
     "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -585,15 +707,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -601,32 +729,43 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
-    "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am",
-    "BoM published no gust direction for this station"
+    "no reading within 45 min of 3pm",
+    "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
   "Sale": {
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -657,15 +796,21 @@
    "missing": [
     "WindGustSpeed",
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -673,15 +818,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -711,15 +862,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -727,15 +884,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -765,15 +928,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
@@ -803,15 +972,21 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
+    "WindDir3pm",
     "WindSpeed9am",
+    "WindSpeed3pm",
     "Humidity9am",
+    "Humidity3pm",
     "Pressure9am",
+    "Pressure3pm",
     "Temp9am",
+    "Temp3pm",
     "PressureChange",
     "HumidityChange"
    ],
    "notes": [
     "no reading within 45 min of 9am",
+    "no reading within 45 min of 3pm",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   }
