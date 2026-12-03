@@ -3,15 +3,9 @@
 An interactive view of Australian rainfall and what a machine learning model can —
 and cannot — tell you about tomorrow's rain, station by station.
 
-Built for **PRT565 Machine Learning, Artificial Intelligence and Algorithms**,
-Charles Darwin University, Darwin (Danala) Campus.
-
-Built for **PRT565 Assessment 3**, Group 85: Harsh Rastogi (student ID 386401),
-Saira Zafar and Tharushi Wimalachandra.
-
-Only my own student ID appears here, because it is the one the assessment materials
-need against this repository. My group members' IDs are personal identifiers and stay
-in the submitted documents rather than on a public page.
+Built by Harsh Rastogi (student ID 386401) as individual work for **PRT565 Machine
+Learning, Artificial Intelligence and Algorithms**, Assessment 3, Charles Darwin
+University, Darwin (Danala) Campus.
 
 ## Status
 
