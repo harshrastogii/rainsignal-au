@@ -8,9 +8,11 @@ name: RainSignal Collector
 
 on:
   schedule:
-    # The models read values recorded at 09:00 and 15:00 station-local time, so the
-    # collector has to be *there* at those moments -- BoM's feed carries only the
-    # current reading and cannot be backfilled.
+    # The models read values recorded at 09:00 and 15:00 station-local time. Each
+    # run now reads those from BoM's 72-hour history bundles (docs/assembler.md),
+    # because GitHub starts scheduled runs late or skips them; the times below were
+    # chosen when the collector had to be *there* at those moments, and are kept
+    # because they also keep latest.json fresh through the Australian day.
     #
     # These UTC times cover 09:00 and 15:00 local across all eight timezones the 44
     # stations span, in both standard time and daylight saving:

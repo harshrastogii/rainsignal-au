@@ -8,6 +8,10 @@ them, and appends anything new to SQLite.
 Storage is idempotent: the primary key is (location, observed_utc), so re-running
 inserts nothing twice and a missed run costs freshness, never completeness.
 
+Each run also reads BoM's 72-hour history bundles and keeps, per station and day,
+the reading nearest 09:00 and 15:00 local. The models need exactly those readings,
+and scheduled runs start too late to catch them live; see bom_ftp.fetch_history.
+
 Live observations are written to data/live/. Historical training data is not touched
 by this process and lives elsewhere; the two never share a file.
 
@@ -21,11 +25,13 @@ import sqlite3
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from collector import store                                       # noqa: E402
-from collector.bom_ftp import fetch_all, log                      # noqa: E402
+from collector.assemble import TARGETS, TOLERANCE_MINUTES          # noqa: E402
+from collector.bom_ftp import fetch_all, fetch_history, log, parse_product  # noqa: E402
 from collector.normalise import to_weatherAUS_partial, validate   # noqa: E402
 from rainsignal.stations import COLLECTABLE, PRODUCTS, UNCOLLECTABLE  # noqa: E402
 
@@ -108,6 +114,76 @@ def age_minutes(observed_utc: str) -> int | None:
     return round((datetime.now(timezone.utc) - seen).total_seconds() / 60)
 
 
+def nearest_to_targets(readings, tz) -> list:
+    """Per local date, the reading nearest 09:00 and nearest 15:00 within tolerance.
+
+    Only these are stored from the history: they are what the assembler reads, and
+    storing every half-hourly reading would add ~2,000 lines a day to the repo.
+    The assembler applies the same tolerance again, so nothing is loosened here.
+    """
+    best = {}                                     # (date, label) -> (gap, reading)
+    for r in readings:
+        try:
+            local = datetime.fromisoformat(r.observed_local)
+        except (TypeError, ValueError):
+            continue
+        if local.tzinfo is None:
+            continue
+        for label, target_time in TARGETS.items():
+            target = datetime.combine(local.astimezone(tz).date(), target_time, tzinfo=tz)
+            gap = abs((local - target).total_seconds()) / 60.0
+            if gap > TOLERANCE_MINUTES:
+                continue
+            key = (target.date(), label)
+            if key not in best or gap < best[key][0]:
+                best[key] = (gap, r)
+    chosen = {id(r): r for _, r in best.values()}   # a reading can serve only one slot anyway
+    return list(chosen.values())
+
+
+def history_readings(current: dict) -> tuple[list, dict]:
+    """The 09:00 and 15:00 readings for every station from the 72-hour history.
+
+    `current` is this run's latest reading per location. History readings at or
+    after it are skipped, so the state product's record -- which also carries the
+    daily maximum, minimum and rainfall -- is the one stored for that moment.
+    """
+    by_product: dict[str, list[str]] = {}
+    for meta in COLLECTABLE.values():
+        if meta.get("wmo_id"):
+            by_product.setdefault(meta["product"], []).append(meta["wmo_id"])
+
+    picked, errors = [], {}
+    for product, wmo_ids in sorted(by_product.items()):
+        try:
+            files = fetch_history(product, wmo_ids)
+        except Exception as exc:                  # noqa: BLE001 - one state, recorded below
+            errors[product] = str(exc)[:200]
+            log(f"{product} history  FAIL  {errors[product]}")
+            continue
+        n = 0
+        for wmo_id, xml in files.items():
+            try:
+                observations = parse_product(xml, product, all_periods=True)
+            except Exception as exc:              # noqa: BLE001 - one station, skipped
+                log(f"{product} history  {wmo_id} unreadable: {exc}")
+                continue
+            readings = [r for r in map(validate, observations)
+                        if r is not None and r.observed_utc and r.observed_local]
+            if not readings:
+                continue
+            location = readings[0].location
+            now = current.get(location)
+            if now is not None and now.observed_utc:
+                readings = [r for r in readings if r.observed_utc < now.observed_utc]
+            chosen = nearest_to_targets(readings, ZoneInfo(COLLECTABLE[location]["tz"]))
+            picked += chosen
+            n += len(chosen)
+        log(f"{product} history  ok    {len(files)}/{len(wmo_ids)} stations, "
+            f"{n} readings near 09:00/15:00")
+    return picked, errors
+
+
 def run_once() -> int:
     started = datetime.now(timezone.utc)
 
@@ -124,9 +200,17 @@ def run_once() -> int:
                 continue
             readings[reading.location] = reading
 
-    # JSONL is the durable store; the cache is rebuilt from it afterwards.
+    # The 09:00 / 15:00 readings from BoM's 72-hour history (network again, but
+    # after the state products, so an outage here never costs the live readings).
+    history, history_errors = history_readings(readings)
+
+    # JSONL is the durable store; the cache is rebuilt from it afterwards. The
+    # state products go first, so for any moment both sources share, the record
+    # kept is the one that also carries the daily aggregates.
     inserted_total = store.append(
         STORE, [to_record(r) for r in readings.values() if r.observed_utc])
+    history_added = store.append(STORE, [to_record(r) for r in history])
+    inserted_total += history_added
     cached = store.rebuild_cache(STORE, CACHE)
 
     # ---- health ----
@@ -166,6 +250,8 @@ def run_once() -> int:
         "stations_missing": [s["location"] for s in per_station if not s["ok"]],
         "stale_detail": stale or None,
         "rows_inserted": inserted_total,
+        "history_rows_inserted": history_added,
+        "history_failed": history_errors or None,
         "bom_stations_ignored_unmapped": unmapped,
         "locations_not_collectable": UNCOLLECTABLE,
         "fields_absent_by_field": {k: len(v) for k, v in sorted(missing_fields.items())},

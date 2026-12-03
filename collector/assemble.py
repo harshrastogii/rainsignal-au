@@ -24,7 +24,10 @@ attributes the feed publishes rather than assumed:
 
   Rainfall(D)  = rainfall_24hr whose window ENDS at 09:00 on D. This is exact --
                  the Bureau's Daily Weather Observations define rainfall as the
-                 precipitation in the 24 hours to 9am.
+                 precipitation in the 24 hours to 9am. Failing that, the
+                 since-9am `rainfall` from the 09:00 reading itself, but only when
+                 its declared window is exactly 09:00 on D-1 to 09:00 on D: the
+                 same 24 hours, read at the moment the count closes.
   MinTemp(D)   = overnight minimum whose window ENDS at 09:00 on D. Note this is
                  the night of D-1 into D; the minimum ending at 09:00 on D+1 is
                  MinTemp(D+1), and using it for D would shift the feature a day.
@@ -135,6 +138,24 @@ def _window_end_on(reading, element, target_date, tz):
     return abs((end - want).total_seconds()) <= 3600      # allow an hour of slack
 
 
+def _exactly_24h_to_9am(reading, element, target_date, tz):
+    """True when this element's window is exactly 09:00 on D-1 to 09:00 on D.
+
+    Stricter than _window_end_on on purpose: a since-9am count read at 08:30 also
+    ends near 09:00 but covers 23.5 hours, and must not stand in for the day.
+    """
+    w = reading["_windows"].get(element)
+    if not w or not (w.get("start") and w.get("end")):
+        return False
+    start, end = _parse_local(w["start"]), _parse_local(w["end"])
+    if start is None or end is None:
+        return False
+    want_end = datetime.combine(target_date, time(9, 0), tzinfo=tz)
+    want_start = want_end - timedelta(days=1)
+    return (abs((start - want_start).total_seconds()) <= 120
+            and abs((end - want_end).total_seconds()) <= 120)
+
+
 def _window_within_day(reading, element, target_date, now_utc):
     """True when this element's window lies inside target_date and has closed.
 
@@ -208,11 +229,18 @@ def assemble_day(db_path: Path, location: str, obs_date: date,
     rain = next((r for r in usable
                  if _window_end_on(r, "rainfall_24hr", obs_date, tz)
                  and r["rainfall_24hr"] is not None), None)
+    rain_col = "rainfall_24hr"
+    if rain is None:
+        rain = next((r for r in usable
+                     if _exactly_24h_to_9am(r, "rainfall", obs_date, tz)
+                     and r["rainfall"] is not None), None)
+        rain_col = "rainfall"
     if rain is not None:
-        row.values["Rainfall"] = rain["rainfall_24hr"]
-        row.values["RainToday"] = ("Yes" if rain["rainfall_24hr"] > RAIN_THRESHOLD_MM
+        row.values["Rainfall"] = rain[rain_col]
+        row.values["RainToday"] = ("Yes" if rain[rain_col] > RAIN_THRESHOLD_MM
                                    else "No")
-        row.provenance["Rainfall"] = {"window_end": rain["_windows"]["rainfall_24hr"]["end"]}
+        row.provenance["Rainfall"] = {"element": rain_col,
+                                      "window_end": rain["_windows"][rain_col]["end"]}
     else:
         row.values["Rainfall"] = None
         row.values["RainToday"] = None

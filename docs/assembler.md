@@ -44,7 +44,7 @@ attributes the feed publishes rather than assumed:
 
 | Feature | Rule | Exact? |
 |---|---|---|
-| `Rainfall` | `rainfall_24hr` whose window **ends 09:00 on D** | yes |
+| `Rainfall` | `rainfall_24hr` whose window **ends 09:00 on D**; else the 09:00 since-9am count whose window is **exactly 09:00 D-1 to 09:00 D** | yes |
 | `MinTemp` | overnight minimum whose window **ends 09:00 on D** | close |
 | `MaxTemp` | daytime maximum whose window **falls on D and has closed** | close |
 
@@ -60,16 +60,33 @@ The dating matters more than the width. **An overnight minimum ending 09:00 on d
 D+1 is `MinTemp(D+1)`, not `MinTemp(D)`.** Assuming otherwise shifts a whole feature
 by a day, and nothing downstream would notice. A test pins this behaviour.
 
-## Collection schedule
+## Where the 09:00 and 15:00 readings come from
 
-The models need readings *at* 09:00 and 15:00 local, so the collector has to be there
-at those moments. The original 3-hourly cron never was — Sydney's closest run was
-10:20 local, 80 minutes past 9am.
+The models need readings *at* 09:00 and 15:00 local. The state products carry only
+the current reading, so at first the collector had to be running at those moments,
+and the schedule was set to fire at exactly those UTC times in every timezone.
 
-The schedule now fires at the UTC times that hit 09:00 and 15:00 across all eight
-timezones in both standard and daylight-saving time, plus a late-local sweep so the
-daytime maximum is read after its window closes. Verified: **every timezone is 0
-minutes from both targets.**
+That was not enough. GitHub starts scheduled workflows late, often by hours, and
+skips some outright; by December 2026 almost no run landed within 45 minutes of a
+target, and **every station was withheld** for missing its 9am and 3pm values.
+
+Each run now also reads BoM's 72-hour history bundle for each state
+(`IDx60910.tgz` on the same FTP service: every station's half-hourly readings for
+the last three days) and stores, per station and day, the reading nearest 09:00 and
+nearest 15:00 within tolerance. Any run in the following three days recovers them,
+whenever it starts. `collector/bom_ftp.py` (`fetch_history`) and
+`collector/collect.py` (`history_readings`).
+
+The history carries the instantaneous elements only. The daily maximum, minimum
+and 24-hour rainfall still come from the state product; their windows stay readable
+for hours, so run timing never mattered for them. Where the state product and the
+history both have a reading for the same moment, the state product's is kept, since
+it also carries those aggregates.
+
+Rainfall has one more source: the 09:00 history reading's since-9am count covers
+09:00 on D-1 to 09:00 on D, which *is* the 24 hours to 9am. It is used only when no
+`rainfall_24hr` matches, and only when its declared window is exactly those 24
+hours (a count read at 08:30 covers 23.5 and is refused).
 
 ## Output
 

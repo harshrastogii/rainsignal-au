@@ -73,7 +73,9 @@ weatherAUS rows are **daily**, carrying readings taken at 09:00 and 15:00 local.
 feed publishes **one current reading per station**. A single observation therefore
 cannot fill the whole schema: `to_weatherAUS_partial()` fills only the columns a
 point-in-time reading legitimately can, and the 9am/3pm columns are assembled from
-stored readings taken at those hours.
+stored readings taken at those hours. Those readings come from BoM's 72-hour history
+bundles (`IDx60910.tgz`), so a run that starts hours late still finds them; see
+`docs/assembler.md`.
 
 This is why the collector stores every reading rather than only the newest, and why
 the product cannot make a full-schema prediction until it has been running for a day.
