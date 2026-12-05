@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-05T13:37:32+00:00",
- "duration_s": 57.6,
+ "run_utc": "2026-12-05T19:07:44+00:00",
+ "duration_s": 53.4,
  "source": "Bureau of Meteorology, anonymous FTP observation products",
  "products_requested": [
   "IDD60920",
@@ -19,7 +19,7 @@
  "stale_detail": [
   {
    "location": "Albany",
-   "age_min": 759
+   "age_min": 1089
   }
  ],
  "rows_inserted": 43,
@@ -34,9 +34,9 @@
   "Wollongong": "no BoM station in the live observation products"
  },
  "fields_absent_by_field": {
-  "MaxTemp": 2,
+  "MaxTemp": 3,
   "MinTemp": 2,
-  "WindGustDir": 6,
+  "WindGustDir": 3,
   "WindGustSpeed": 2
  },
  "detail": [
@@ -44,22 +44,18 @@
    "location": "Adelaide",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
-   "fields_present": 10,
-   "fields_rejected": {
-    "wind_dir": "not a 16-point compass label: 'CALM'"
-   },
-   "fields_absent": [
-    "WindGustDir"
-   ]
+   "fields_present": 12,
+   "fields_rejected": null,
+   "fields_absent": null
   },
   {
    "location": "Albany",
    "ok": true,
    "stale": true,
    "observed_utc": "2026-12-05T01:00:00+00:00",
-   "age_min": 759,
+   "age_min": 1089,
    "fields_present": 6,
    "fields_rejected": null,
    "fields_absent": [
@@ -73,17 +69,19 @@
    "location": "Albury",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
-   "fields_present": 12,
-   "fields_rejected": null,
+   "fields_present": 11,
+   "fields_rejected": {
+    "wind_dir": "not a 16-point compass label: 'CALM'"
+   },
    "fields_absent": null
   },
   {
    "location": "AliceSprings",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -93,17 +91,19 @@
    "location": "BadgerysCreek",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
-   "fields_present": 12,
-   "fields_rejected": null,
+   "fields_present": 11,
+   "fields_rejected": {
+    "wind_dir": "not a 16-point compass label: 'CALM'"
+   },
    "fields_absent": null
   },
   {
    "location": "Ballarat",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -113,7 +113,7 @@
    "location": "Bendigo",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -123,7 +123,7 @@
    "location": "Brisbane",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -133,7 +133,7 @@
    "location": "Cairns",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -143,7 +143,7 @@
    "location": "Canberra",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -153,7 +153,7 @@
    "location": "Cobar",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -163,7 +163,7 @@
    "location": "CoffsHarbour",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -173,31 +173,31 @@
    "location": "Dartmoor",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
-   "fields_present": 10,
+   "fields_present": 11,
    "fields_rejected": {
     "wind_dir": "not a 16-point compass label: 'CALM'"
    },
-   "fields_absent": [
-    "WindGustDir"
-   ]
+   "fields_absent": null
   },
   {
    "location": "Darwin",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
-   "fields_present": 12,
-   "fields_rejected": null,
+   "fields_present": 11,
+   "fields_rejected": {
+    "wind_dir": "not a 16-point compass label: 'CALM'"
+   },
    "fields_absent": null
   },
   {
    "location": "GoldCoast",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 9,
    "fields_rejected": null,
@@ -210,7 +210,7 @@
    "location": "Hobart",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -220,7 +220,7 @@
    "location": "Launceston",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 10,
    "fields_rejected": null,
@@ -230,7 +230,7 @@
    "location": "Melbourne",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -240,7 +240,7 @@
    "location": "MelbourneAirport",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -250,7 +250,7 @@
    "location": "Mildura",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -260,7 +260,7 @@
    "location": "Moree",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -270,21 +270,17 @@
    "location": "MountGambier",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
-   "fields_present": 10,
-   "fields_rejected": {
-    "wind_dir": "not a 16-point compass label: 'CALM'"
-   },
-   "fields_absent": [
-    "WindGustDir"
-   ]
+   "fields_present": 12,
+   "fields_rejected": null,
+   "fields_absent": null
   },
   {
    "location": "MountGinini",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 10,
    "fields_rejected": null,
@@ -294,7 +290,7 @@
    "location": "Newcastle",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 10,
    "fields_rejected": null,
@@ -304,7 +300,7 @@
    "location": "NorahHead",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -314,7 +310,7 @@
    "location": "NorfolkIsland",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -324,7 +320,7 @@
    "location": "Nuriootpa",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -334,7 +330,7 @@
    "location": "PearceRAAF",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -344,49 +340,17 @@
    "location": "Penrith",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
-   "fields_present": 9,
-   "fields_rejected": {
-    "wind_dir": "not a 16-point compass label: 'CALM'"
-   },
+   "fields_present": 10,
+   "fields_rejected": null,
    "fields_absent": null
   },
   {
    "location": "Perth",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
-   "age_min": 9,
-   "fields_present": 12,
-   "fields_rejected": null,
-   "fields_absent": null
-  },
-  {
-   "location": "PerthAirport",
-   "ok": true,
-   "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
-   "age_min": 9,
-   "fields_present": 12,
-   "fields_rejected": null,
-   "fields_absent": null
-  },
-  {
-   "location": "Portland",
-   "ok": true,
-   "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
-   "age_min": 9,
-   "fields_present": 12,
-   "fields_rejected": null,
-   "fields_absent": null
-  },
-  {
-   "location": "Richmond",
-   "ok": true,
-   "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 10,
    "fields_rejected": {
@@ -397,10 +361,44 @@
    ]
   },
   {
+   "location": "PerthAirport",
+   "ok": true,
+   "stale": false,
+   "observed_utc": "2026-12-05T19:00:00+00:00",
+   "age_min": 9,
+   "fields_present": 12,
+   "fields_rejected": null,
+   "fields_absent": null
+  },
+  {
+   "location": "Portland",
+   "ok": true,
+   "stale": false,
+   "observed_utc": "2026-12-05T19:00:00+00:00",
+   "age_min": 9,
+   "fields_present": 12,
+   "fields_rejected": null,
+   "fields_absent": null
+  },
+  {
+   "location": "Richmond",
+   "ok": true,
+   "stale": false,
+   "observed_utc": "2026-12-05T19:00:00+00:00",
+   "age_min": 9,
+   "fields_present": 10,
+   "fields_rejected": {
+    "wind_dir": "not a 16-point compass label: 'CALM'"
+   },
+   "fields_absent": [
+    "MaxTemp"
+   ]
+  },
+  {
    "location": "Sale",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -410,7 +408,7 @@
    "location": "SalmonGums",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 10,
    "fields_rejected": null,
@@ -420,7 +418,7 @@
    "location": "Sydney",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 10,
    "fields_rejected": null,
@@ -433,7 +431,7 @@
    "location": "SydneyAirport",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -443,7 +441,7 @@
    "location": "Townsville",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -453,17 +451,19 @@
    "location": "Tuggeranong",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
-   "fields_present": 12,
-   "fields_rejected": null,
+   "fields_present": 11,
+   "fields_rejected": {
+    "wind_dir": "not a 16-point compass label: 'CALM'"
+   },
    "fields_absent": null
   },
   {
    "location": "WaggaWagga",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -473,7 +473,7 @@
    "location": "Walpole",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -483,7 +483,7 @@
    "location": "Williamtown",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -493,7 +493,7 @@
    "location": "Witchcliffe",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -503,7 +503,7 @@
    "location": "Woomera",
    "ok": true,
    "stale": false,
-   "observed_utc": "2026-12-05T13:30:00+00:00",
+   "observed_utc": "2026-12-05T19:00:00+00:00",
    "age_min": 9,
    "fields_present": 12,
    "fields_rejected": null,
@@ -511,5 +511,5 @@
   }
  ],
  "store": "data/live",
- "rows_in_store": 21708
+ "rows_in_store": 21751
 }
