@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T13:27:24+00:00",
+ "generated_utc": "2026-12-10T04:29:40+00:00",
  "observation_date": "2026-12-09",
  "target_date": "2026-12-10",
  "what_this_is": "A machine-learning estimate of the chance of more than 1 mm of rain on the target date, computed from completed observations recorded on the observation date.",
@@ -781,7 +781,7 @@
    }
   },
   "PearceRAAF": {
-   "rain_probability": 0.1896,
+   "rain_probability": 0.2068,
    "observation_date": "2026-12-09",
    "target_date": "2026-12-10",
    "inputs_present": 22,
@@ -793,8 +793,8 @@
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T14:50:00+08:00",
-     "offset_min": 10.0
+     "observed_local": "2026-12-09T15:00:00+08:00",
+     "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
@@ -817,7 +817,7 @@
    }
   },
   "Perth": {
-   "rain_probability": 0.163,
+   "rain_probability": 0.1685,
    "observation_date": "2026-12-09",
    "target_date": "2026-12-10",
    "inputs_present": 22,
@@ -829,8 +829,8 @@
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T14:50:00+08:00",
-     "offset_min": 10.0
+     "observed_local": "2026-12-09T15:00:00+08:00",
+     "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
@@ -853,7 +853,7 @@
    }
   },
   "PerthAirport": {
-   "rain_probability": 0.2381,
+   "rain_probability": 0.1808,
    "observation_date": "2026-12-09",
    "target_date": "2026-12-10",
    "inputs_present": 22,
@@ -865,8 +865,8 @@
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T14:50:00+08:00",
-     "offset_min": 10.0
+     "observed_local": "2026-12-09T15:00:00+08:00",
+     "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
@@ -1141,7 +1141,7 @@
    }
   },
   "Walpole": {
-   "rain_probability": 0.258,
+   "rain_probability": 0.2795,
    "observation_date": "2026-12-09",
    "target_date": "2026-12-10",
    "inputs_present": 22,
@@ -1153,8 +1153,8 @@
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T14:50:00+08:00",
-     "offset_min": 10.0
+     "observed_local": "2026-12-09T15:00:00+08:00",
+     "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
@@ -1213,7 +1213,7 @@
    }
   },
   "Witchcliffe": {
-   "rain_probability": 0.2614,
+   "rain_probability": 0.2797,
    "observation_date": "2026-12-09",
    "target_date": "2026-12-10",
    "inputs_present": 22,
@@ -1225,8 +1225,8 @@
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T14:50:00+08:00",
-     "offset_min": 10.0
+     "observed_local": "2026-12-09T15:00:00+08:00",
+     "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
