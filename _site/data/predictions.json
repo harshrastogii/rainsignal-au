@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-10T04:29:40+00:00",
- "observation_date": "2026-12-09",
- "target_date": "2026-12-10",
+ "generated_utc": "2026-12-11T00:32:40+00:00",
+ "observation_date": "2026-12-10",
+ "target_date": "2026-12-11",
  "what_this_is": "A machine-learning estimate of the chance of more than 1 mm of rain on the target date, computed from completed observations recorded on the observation date.",
  "not_a_bureau_forecast": true,
  "disclaimer": "This is a model estimate produced by a student project, not a forecast issued by the Bureau of Meteorology. For official forecasts see bom.gov.au.",
@@ -19,1266 +19,1228 @@
   "reports": "probability, not a yes/no label",
   "note": "Stage 3 measured the best decision threshold near 0.31 rather than 0.5, so no label is imposed here."
  },
- "stations_predicted": 35,
- "stations_withheld": 9,
+ "stations_predicted": 34,
+ "stations_withheld": 10,
  "predictions": {
   "Adelaide": {
-   "rain_probability": 0.2452,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0579,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+10:30",
+     "observed_local": "2026-12-10T09:00:00+10:30",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+10:30",
+     "observed_local": "2026-12-10T15:00:00+10:30",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+10:30"
+     "window_end": "2026-12-10T09:00:00+10:30"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+10:30",
-      "end": "2026-12-09T09:00:00+10:30",
+      "start": "2026-12-09T18:00:00+10:30",
+      "end": "2026-12-10T09:00:00+10:30",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+10:30",
-      "end": "2026-12-09T21:00:00+10:30",
+      "start": "2026-12-10T06:00:00+10:30",
+      "end": "2026-12-10T21:00:00+10:30",
       "instance": "running"
      }
     }
    }
   },
   "Albury": {
-   "rain_probability": 0.0549,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0038,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "AliceSprings": {
-   "rain_probability": 0.0064,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0591,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+09:30",
+     "observed_local": "2026-12-10T09:00:00+09:30",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+09:30",
+     "observed_local": "2026-12-10T15:00:00+09:30",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+09:30"
+     "window_end": "2026-12-10T09:00:00+09:30"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+09:30",
-      "end": "2026-12-09T09:00:00+09:30",
+      "start": "2026-12-09T18:00:00+09:30",
+      "end": "2026-12-10T09:00:00+09:30",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+09:30",
-      "end": "2026-12-09T21:00:00+09:30",
+      "start": "2026-12-10T06:00:00+09:30",
+      "end": "2026-12-10T21:00:00+09:30",
       "instance": "running"
      }
     }
    }
   },
   "BadgerysCreek": {
-   "rain_probability": 0.0246,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0078,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "Ballarat": {
-   "rain_probability": 0.1541,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0493,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "Bendigo": {
-   "rain_probability": 0.0669,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.007,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "Brisbane": {
-   "rain_probability": 0.6398,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.1421,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+10:00",
+     "observed_local": "2026-12-10T09:00:00+10:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+10:00",
+     "observed_local": "2026-12-10T15:00:00+10:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+10:00"
+     "window_end": "2026-12-10T09:00:00+10:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+10:00",
-      "end": "2026-12-09T09:00:00+10:00",
+      "start": "2026-12-09T18:00:00+10:00",
+      "end": "2026-12-10T09:00:00+10:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+10:00",
-      "end": "2026-12-09T21:00:00+10:00",
+      "start": "2026-12-10T06:00:00+10:00",
+      "end": "2026-12-10T21:00:00+10:00",
       "instance": "running"
      }
     }
    }
   },
   "Cairns": {
-   "rain_probability": 0.051,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0243,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+10:00",
+     "observed_local": "2026-12-10T09:00:00+10:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+10:00",
+     "observed_local": "2026-12-10T15:00:00+10:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+10:00"
+     "window_end": "2026-12-10T09:00:00+10:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+10:00",
-      "end": "2026-12-09T09:00:00+10:00",
+      "start": "2026-12-09T18:00:00+10:00",
+      "end": "2026-12-10T09:00:00+10:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+10:00",
-      "end": "2026-12-09T21:00:00+10:00",
+      "start": "2026-12-10T06:00:00+10:00",
+      "end": "2026-12-10T21:00:00+10:00",
       "instance": "running"
      }
     }
    }
   },
   "Canberra": {
-   "rain_probability": 0.0284,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.012,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "Cobar": {
-   "rain_probability": 0.0149,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0015,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "CoffsHarbour": {
-   "rain_probability": 0.243,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
-   "inputs_present": 21,
+   "rain_probability": 0.2936,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
+   "inputs_present": 22,
    "inputs_total": 22,
-   "imputed_by_frozen_pipeline": [
-    "WindGustDir"
-   ],
+   "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "Dartmoor": {
-   "rain_probability": 0.1257,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.08,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "Darwin": {
-   "rain_probability": 0.3306,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.2634,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+09:30",
+     "observed_local": "2026-12-10T09:00:00+09:30",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+09:30",
+     "observed_local": "2026-12-10T15:00:00+09:30",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+09:30"
+     "window_end": "2026-12-10T09:00:00+09:30"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+09:30",
-      "end": "2026-12-09T09:00:00+09:30",
+      "start": "2026-12-09T18:00:00+09:30",
+      "end": "2026-12-10T09:00:00+09:30",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+09:30",
-      "end": "2026-12-09T21:00:00+09:30",
+      "start": "2026-12-10T06:00:00+09:30",
+      "end": "2026-12-10T21:00:00+09:30",
       "instance": "running"
      }
     }
    }
   },
   "Hobart": {
-   "rain_probability": 0.4605,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.1455,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "Melbourne": {
-   "rain_probability": 0.2852,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.1048,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "MelbourneAirport": {
-   "rain_probability": 0.1376,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0398,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "Mildura": {
-   "rain_probability": 0.0287,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0018,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "Moree": {
-   "rain_probability": 0.4938,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0006,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "MountGambier": {
-   "rain_probability": 0.2505,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0281,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+10:30",
+     "observed_local": "2026-12-10T09:00:00+10:30",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+10:30",
+     "observed_local": "2026-12-10T15:00:00+10:30",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+10:30"
+     "window_end": "2026-12-10T09:00:00+10:30"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+10:30",
-      "end": "2026-12-09T09:00:00+10:30",
+      "start": "2026-12-09T18:00:00+10:30",
+      "end": "2026-12-10T09:00:00+10:30",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+10:30",
-      "end": "2026-12-09T21:00:00+10:30",
+      "start": "2026-12-10T06:00:00+10:30",
+      "end": "2026-12-10T21:00:00+10:30",
       "instance": "running"
      }
     }
    }
   },
   "NorfolkIsland": {
-   "rain_probability": 0.1358,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.1518,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T08:30:00+11:30",
+     "observed_local": "2026-12-10T08:30:00+11:30",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T14:30:00+11:30",
+     "observed_local": "2026-12-10T14:30:00+11:30",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:30"
+     "window_end": "2026-12-10T09:00:00+11:30"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:30",
-      "end": "2026-12-09T09:00:00+11:30",
+      "start": "2026-12-09T18:00:00+11:30",
+      "end": "2026-12-10T09:00:00+11:30",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:30",
-      "end": "2026-12-09T21:00:00+11:30",
+      "start": "2026-12-10T06:00:00+11:30",
+      "end": "2026-12-10T21:00:00+11:30",
       "instance": "running"
      }
     }
    }
   },
   "Nuriootpa": {
-   "rain_probability": 0.0999,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0181,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+10:30",
+     "observed_local": "2026-12-10T09:00:00+10:30",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+10:30",
+     "observed_local": "2026-12-10T15:00:00+10:30",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+10:30"
+     "window_end": "2026-12-10T09:00:00+10:30"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+10:30",
-      "end": "2026-12-09T09:00:00+10:30",
+      "start": "2026-12-09T18:00:00+10:30",
+      "end": "2026-12-10T09:00:00+10:30",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+10:30",
-      "end": "2026-12-09T21:00:00+10:30",
+      "start": "2026-12-10T06:00:00+10:30",
+      "end": "2026-12-10T21:00:00+10:30",
       "instance": "running"
      }
     }
    }
   },
   "PearceRAAF": {
-   "rain_probability": 0.2068,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0751,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+08:00",
+     "observed_local": "2026-12-10T09:00:00+08:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+08:00",
+     "observed_local": "2026-12-10T15:00:00+08:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+08:00"
+     "window_end": "2026-12-10T09:00:00+08:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+08:00",
-      "end": "2026-12-09T09:00:00+08:00",
+      "start": "2026-12-09T18:00:00+08:00",
+      "end": "2026-12-10T09:00:00+08:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+08:00",
-      "end": "2026-12-09T21:00:00+08:00",
+      "start": "2026-12-10T06:00:00+08:00",
+      "end": "2026-12-10T21:00:00+08:00",
       "instance": "running"
      }
     }
    }
   },
   "Perth": {
-   "rain_probability": 0.1685,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.1093,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+08:00",
+     "observed_local": "2026-12-10T09:00:00+08:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+08:00",
+     "observed_local": "2026-12-10T15:00:00+08:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+08:00"
+     "window_end": "2026-12-10T09:00:00+08:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+08:00",
-      "end": "2026-12-09T09:00:00+08:00",
+      "start": "2026-12-09T18:00:00+08:00",
+      "end": "2026-12-10T09:00:00+08:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+08:00",
-      "end": "2026-12-09T21:00:00+08:00",
+      "start": "2026-12-10T06:00:00+08:00",
+      "end": "2026-12-10T21:00:00+08:00",
       "instance": "running"
      }
     }
    }
   },
   "PerthAirport": {
-   "rain_probability": 0.1808,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.1378,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+08:00",
+     "observed_local": "2026-12-10T09:00:00+08:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+08:00",
+     "observed_local": "2026-12-10T15:00:00+08:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+08:00"
+     "window_end": "2026-12-10T09:00:00+08:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+08:00",
-      "end": "2026-12-09T09:00:00+08:00",
+      "start": "2026-12-09T18:00:00+08:00",
+      "end": "2026-12-10T09:00:00+08:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+08:00",
-      "end": "2026-12-09T21:00:00+08:00",
+      "start": "2026-12-10T06:00:00+08:00",
+      "end": "2026-12-10T21:00:00+08:00",
       "instance": "running"
      }
     }
    }
   },
   "Portland": {
-   "rain_probability": 0.3502,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.2718,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "Richmond": {
-   "rain_probability": 0.0168,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0329,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
-      "instance": "running"
-     }
-    }
-   }
-  },
-  "Sale": {
-   "rain_probability": 0.5007,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
-   "inputs_present": 22,
-   "inputs_total": 22,
-   "imputed_by_frozen_pipeline": null,
-   "provenance": {
-    "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
-     "offset_min": 0.0
-    },
-    "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
-     "offset_min": 0.0
-    },
-    "Rainfall": {
-     "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
-    },
-    "MinTemp": {
-     "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
-      "instance": "running"
-     }
-    },
-    "MaxTemp": {
-     "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "SydneyAirport": {
-   "rain_probability": 0.2702,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.1401,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "Townsville": {
-   "rain_probability": 0.0289,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0386,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+10:00",
+     "observed_local": "2026-12-10T09:00:00+10:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+10:00",
+     "observed_local": "2026-12-10T15:00:00+10:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+10:00"
+     "window_end": "2026-12-10T09:00:00+10:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+10:00",
-      "end": "2026-12-09T09:00:00+10:00",
+      "start": "2026-12-09T18:00:00+10:00",
+      "end": "2026-12-10T09:00:00+10:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+10:00",
-      "end": "2026-12-09T21:00:00+10:00",
+      "start": "2026-12-10T06:00:00+10:00",
+      "end": "2026-12-10T21:00:00+10:00",
       "instance": "running"
      }
     }
    }
   },
   "Tuggeranong": {
-   "rain_probability": 0.0223,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.012,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "WaggaWagga": {
-   "rain_probability": 0.1129,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0046,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "Walpole": {
-   "rain_probability": 0.2795,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.622,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+08:00",
+     "observed_local": "2026-12-10T09:00:00+08:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+08:00",
+     "observed_local": "2026-12-10T15:00:00+08:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+08:00"
+     "window_end": "2026-12-10T09:00:00+08:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+08:00",
-      "end": "2026-12-09T09:00:00+08:00",
+      "start": "2026-12-09T18:00:00+08:00",
+      "end": "2026-12-10T09:00:00+08:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+08:00",
-      "end": "2026-12-09T21:00:00+08:00",
+      "start": "2026-12-10T06:00:00+08:00",
+      "end": "2026-12-10T21:00:00+08:00",
       "instance": "running"
      }
     }
    }
   },
   "Williamtown": {
-   "rain_probability": 0.2518,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.1186,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+11:00",
+     "observed_local": "2026-12-10T09:00:00+11:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+11:00",
+     "observed_local": "2026-12-10T15:00:00+11:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+11:00"
+     "window_end": "2026-12-10T09:00:00+11:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+11:00",
-      "end": "2026-12-09T09:00:00+11:00",
+      "start": "2026-12-09T18:00:00+11:00",
+      "end": "2026-12-10T09:00:00+11:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+11:00",
-      "end": "2026-12-09T21:00:00+11:00",
+      "start": "2026-12-10T06:00:00+11:00",
+      "end": "2026-12-10T21:00:00+11:00",
       "instance": "running"
      }
     }
    }
   },
   "Witchcliffe": {
-   "rain_probability": 0.2797,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.4494,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+08:00",
+     "observed_local": "2026-12-10T09:00:00+08:00",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+08:00",
+     "observed_local": "2026-12-10T15:00:00+08:00",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+08:00"
+     "window_end": "2026-12-10T09:00:00+08:00"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+08:00",
-      "end": "2026-12-09T09:00:00+08:00",
+      "start": "2026-12-09T18:00:00+08:00",
+      "end": "2026-12-10T09:00:00+08:00",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+08:00",
-      "end": "2026-12-09T21:00:00+08:00",
+      "start": "2026-12-10T06:00:00+08:00",
+      "end": "2026-12-10T21:00:00+08:00",
       "instance": "running"
      }
     }
    }
   },
   "Woomera": {
-   "rain_probability": 0.0053,
-   "observation_date": "2026-12-09",
-   "target_date": "2026-12-10",
+   "rain_probability": 0.0032,
+   "observation_date": "2026-12-10",
+   "target_date": "2026-12-11",
    "inputs_present": 22,
    "inputs_total": 22,
    "imputed_by_frozen_pipeline": null,
    "provenance": {
     "9am": {
-     "observed_local": "2026-12-09T09:00:00+10:30",
+     "observed_local": "2026-12-10T09:00:00+10:30",
      "offset_min": 0.0
     },
     "3pm": {
-     "observed_local": "2026-12-09T15:00:00+10:30",
+     "observed_local": "2026-12-10T15:00:00+10:30",
      "offset_min": 0.0
     },
     "Rainfall": {
      "element": "rainfall_24hr",
-     "window_end": "2026-12-09T09:00:00+10:30"
+     "window_end": "2026-12-10T09:00:00+10:30"
     },
     "MinTemp": {
      "window": {
-      "start": "2026-12-08T18:00:00+10:30",
-      "end": "2026-12-09T09:00:00+10:30",
+      "start": "2026-12-09T18:00:00+10:30",
+      "end": "2026-12-10T09:00:00+10:30",
       "instance": "running"
      }
     },
     "MaxTemp": {
      "window": {
-      "start": "2026-12-09T06:00:00+10:30",
-      "end": "2026-12-09T21:00:00+10:30",
+      "start": "2026-12-10T06:00:00+10:30",
+      "end": "2026-12-10T21:00:00+10:30",
       "instance": "running"
      }
     }
@@ -1362,7 +1324,8 @@
    "reason": "required observations incomplete",
    "missing": [
     "WindDir9am",
-    "WindDir3pm"
+    "WindDir3pm",
+    "WindSpeed3pm"
    ],
    "notes": [
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
@@ -1376,6 +1339,17 @@
     "PressureChange"
    ],
    "notes": [
+    "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
+   ]
+  },
+  "Sale": {
+   "reason": "required observations incomplete",
+   "missing": [
+    "Rainfall",
+    "RainToday"
+   ],
+   "notes": [
+    "no rainfall_24hr window ending 09:00 on this date",
     "MaxTemp/MinTemp use BoM's 06:00-21:00 and 18:00-09:00 windows; weatherAUS uses 9am-to-9am"
    ]
   },
