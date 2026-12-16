@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T14:46:56+00:00",
+ "generated_utc": "2026-12-16T08:58:53+00:00",
  "observation_date": "2026-12-15",
  "target_date": "2026-12-16",
  "what_this_is": "A machine-learning estimate of the chance of more than 1 mm of rain on the target date, computed from completed observations recorded on the observation date.",
@@ -743,7 +743,7 @@
    }
   },
   "PearceRAAF": {
-   "rain_probability": 0.0252,
+   "rain_probability": 0.0202,
    "observation_date": "2026-12-15",
    "target_date": "2026-12-16",
    "inputs_present": 22,
@@ -779,7 +779,7 @@
    }
   },
   "Perth": {
-   "rain_probability": 0.0126,
+   "rain_probability": 0.0133,
    "observation_date": "2026-12-15",
    "target_date": "2026-12-16",
    "inputs_present": 22,
@@ -815,7 +815,7 @@
    }
   },
   "PerthAirport": {
-   "rain_probability": 0.034,
+   "rain_probability": 0.0199,
    "observation_date": "2026-12-15",
    "target_date": "2026-12-16",
    "inputs_present": 22,
