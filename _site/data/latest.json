@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T02:36:51+00:00",
+ "generated_utc": "2026-12-22T03:26:23+00:00",
  "source": "Bureau of Meteorology, anonymous FTP observation products",
  "attribution": "Bureau of Meteorology, \u00a9 Commonwealth of Australia.",
  "stale_after_minutes": 180,
@@ -9,12 +9,12 @@
    "MinTemp": 29.7,
    "MaxTemp": 39.6,
    "Rainfall": 0.0,
-   "WindGustSpeed": 50.0,
-   "WindGustDir": "NNW",
+   "WindGustSpeed": 54.0,
+   "WindGustDir": "NW",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:00:00+10:30",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T13:50:00+10:30",
+   "age_min": 7
   },
   "Albany": {
    "Location": "Albany",
@@ -26,79 +26,79 @@
    "RainToday": "Yes",
    "observed_utc": "2026-12-22T01:00:00+00:00",
    "observed_local": "2026-12-22T09:00:00+08:00",
-   "age_min": 98
+   "age_min": 147
   },
   "Albury": {
    "Location": "Albury",
    "MinTemp": 17.4,
-   "MaxTemp": 35.3,
+   "MaxTemp": 36.1,
    "Rainfall": 0.0,
-   "WindGustSpeed": 33.0,
+   "WindGustSpeed": 37.0,
    "WindGustDir": "N",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "AliceSprings": {
    "Location": "AliceSprings",
    "MinTemp": 23.5,
-   "MaxTemp": 40.8,
+   "MaxTemp": 41.1,
    "Rainfall": 0.0,
    "WindGustSpeed": 41.0,
    "WindGustDir": "NNW",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T12:00:00+09:30",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T12:50:00+09:30",
+   "age_min": 7
   },
   "BadgerysCreek": {
    "Location": "BadgerysCreek",
    "MinTemp": 15.1,
-   "MaxTemp": 33.5,
+   "MaxTemp": 34.6,
    "Rainfall": 0.0,
-   "WindGustSpeed": 22.0,
-   "WindGustDir": "E",
+   "WindGustSpeed": 26.0,
+   "WindGustDir": "NE",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Ballarat": {
    "Location": "Ballarat",
    "MinTemp": 20.7,
-   "MaxTemp": 34.2,
+   "MaxTemp": 34.5,
    "Rainfall": 0.0,
-   "WindGustSpeed": 67.0,
+   "WindGustSpeed": 69.0,
    "WindGustDir": "N",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Bendigo": {
    "Location": "Bendigo",
    "MinTemp": 18.3,
-   "MaxTemp": 37.0,
+   "MaxTemp": 37.9,
    "Rainfall": 0.0,
    "WindGustSpeed": 54.0,
    "WindGustDir": "N",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Brisbane": {
    "Location": "Brisbane",
    "MinTemp": 21.4,
-   "MaxTemp": 25.8,
+   "MaxTemp": 25.9,
    "Rainfall": 19.8,
    "WindGustSpeed": 33.0,
    "WindGustDir": "ENE",
    "RainToday": "Yes",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T12:30:00+10:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T13:20:00+10:00",
+   "age_min": 7
   },
   "Cairns": {
    "Location": "Cairns",
@@ -108,69 +108,69 @@
    "WindGustSpeed": 30.0,
    "WindGustDir": "SSE",
    "RainToday": "Yes",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T12:30:00+10:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T13:20:00+10:00",
+   "age_min": 7
   },
   "Canberra": {
    "Location": "Canberra",
    "MinTemp": 12.6,
-   "MaxTemp": 34.0,
+   "MaxTemp": 35.0,
    "Rainfall": 0.0,
-   "WindGustSpeed": 28.0,
-   "WindGustDir": "NW",
+   "WindGustSpeed": 35.0,
+   "WindGustDir": "WSW",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Cobar": {
    "Location": "Cobar",
    "MinTemp": 21.7,
-   "MaxTemp": 34.7,
+   "MaxTemp": 34.9,
    "Rainfall": 0.0,
    "WindGustSpeed": 39.0,
-   "WindGustDir": "NNE",
+   "WindGustDir": "N",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "CoffsHarbour": {
    "Location": "CoffsHarbour",
    "MinTemp": 17.3,
-   "MaxTemp": 27.9,
+   "MaxTemp": 28.2,
    "Rainfall": 0.2,
-   "WindGustSpeed": 37.0,
-   "WindGustDir": "NNE",
+   "WindGustSpeed": 39.0,
+   "WindGustDir": "NE",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Dartmoor": {
    "Location": "Dartmoor",
    "MinTemp": 22.0,
-   "MaxTemp": 40.4,
+   "MaxTemp": 41.1,
    "Rainfall": 0.0,
    "WindGustSpeed": 74.0,
    "WindGustDir": "N",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Darwin": {
    "Location": "Darwin",
    "MinTemp": 25.4,
    "MaxTemp": 31.8,
    "Rainfall": 15.4,
-   "WindGustSpeed": 30.0,
-   "WindGustDir": "NW",
+   "WindGustSpeed": 32.0,
+   "WindGustDir": "WNW",
    "RainToday": "Yes",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T12:00:00+09:30",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T12:50:00+09:30",
+   "age_min": 7
   },
   "GoldCoast": {
    "Location": "GoldCoast",
@@ -180,129 +180,129 @@
    "WindGustSpeed": 43.0,
    "WindGustDir": "E",
    "RainToday": "Yes",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T12:30:00+10:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T13:20:00+10:00",
+   "age_min": 7
   },
   "Hobart": {
    "Location": "Hobart",
    "MinTemp": 16.0,
-   "MaxTemp": 39.7,
+   "MaxTemp": 40.0,
    "Rainfall": 0.0,
    "WindGustSpeed": 63.0,
    "WindGustDir": "WNW",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Launceston": {
    "Location": "Launceston",
    "MinTemp": 14.2,
-   "MaxTemp": 33.0,
+   "MaxTemp": 33.2,
    "Rainfall": 0.0,
    "WindGustSpeed": 41.0,
-   "WindGustDir": "NW",
+   "WindGustDir": "NNW",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Melbourne": {
    "Location": "Melbourne",
    "MinTemp": 24.0,
-   "MaxTemp": 36.6,
+   "MaxTemp": 37.4,
    "Rainfall": 0.0,
-   "WindGustSpeed": 50.0,
+   "WindGustSpeed": 52.0,
    "WindGustDir": "NNW",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "MelbourneAirport": {
    "Location": "MelbourneAirport",
    "MinTemp": 25.7,
-   "MaxTemp": 37.4,
+   "MaxTemp": 38.5,
    "Rainfall": 0.0,
-   "WindGustSpeed": 59.0,
-   "WindGustDir": "NNW",
+   "WindGustSpeed": 67.0,
+   "WindGustDir": "N",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Mildura": {
    "Location": "Mildura",
    "MinTemp": 25.6,
-   "MaxTemp": 38.2,
+   "MaxTemp": 39.1,
    "Rainfall": 0.0,
    "WindGustSpeed": 56.0,
    "WindGustDir": "N",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Moree": {
    "Location": "Moree",
    "MinTemp": 19.2,
-   "MaxTemp": 32.7,
+   "MaxTemp": 33.5,
    "Rainfall": 0.0,
    "WindGustSpeed": 37.0,
    "WindGustDir": "NNE",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "MountGambier": {
    "Location": "MountGambier",
    "MinTemp": 23.5,
-   "MaxTemp": 40.3,
+   "MaxTemp": 41.1,
    "Rainfall": 0.0,
    "WindGustSpeed": 72.0,
    "WindGustDir": "N",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:00:00+10:30",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T13:50:00+10:30",
+   "age_min": 7
   },
   "MountGinini": {
    "Location": "MountGinini",
    "MinTemp": 12.7,
-   "MaxTemp": 23.7,
+   "MaxTemp": 24.4,
    "Rainfall": 0.0,
-   "WindGustSpeed": 26.0,
+   "WindGustSpeed": 30.0,
    "WindGustDir": "WNW",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Newcastle": {
    "Location": "Newcastle",
    "MinTemp": 19.6,
    "MaxTemp": 26.4,
    "Rainfall": 0.0,
-   "WindGustSpeed": 35.0,
+   "WindGustSpeed": 41.0,
    "WindGustDir": "E",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "NorahHead": {
    "Location": "NorahHead",
    "MinTemp": 19.2,
-   "MaxTemp": 28.6,
+   "MaxTemp": 29.0,
    "Rainfall": 0.2,
    "WindGustSpeed": 35.0,
-   "WindGustDir": "NNE",
+   "WindGustDir": "NE",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "NorfolkIsland": {
    "Location": "NorfolkIsland",
@@ -312,93 +312,93 @@
    "WindGustSpeed": 32.0,
    "WindGustDir": "S",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T14:00:00+11:30",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:50:00+11:30",
+   "age_min": 7
   },
   "Nuriootpa": {
    "Location": "Nuriootpa",
    "MinTemp": 27.1,
-   "MaxTemp": 39.0,
+   "MaxTemp": 39.3,
    "Rainfall": 0.0,
    "WindGustSpeed": 50.0,
    "WindGustDir": "N",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:00:00+10:30",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T13:50:00+10:30",
+   "age_min": 7
   },
   "PearceRAAF": {
    "Location": "PearceRAAF",
    "MinTemp": 14.1,
-   "MaxTemp": 24.1,
+   "MaxTemp": 25.2,
    "Rainfall": 0.0,
    "WindGustSpeed": 43.0,
    "WindGustDir": "SE",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T10:30:00+08:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T11:20:00+08:00",
+   "age_min": 7
   },
   "Penrith": {
    "Location": "Penrith",
    "MinTemp": 16.8,
-   "MaxTemp": 33.6,
+   "MaxTemp": 35.8,
    "Rainfall": 0.0,
    "WindGustSpeed": 15.0,
-   "WindGustDir": "NNW",
+   "WindGustDir": "S",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Perth": {
    "Location": "Perth",
    "MinTemp": 14.7,
-   "MaxTemp": 22.8,
+   "MaxTemp": 24.3,
    "Rainfall": 0.0,
    "WindGustSpeed": 26.0,
    "WindGustDir": "SSE",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T10:30:00+08:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T11:20:00+08:00",
+   "age_min": 7
   },
   "PerthAirport": {
    "Location": "PerthAirport",
    "MinTemp": 14.9,
-   "MaxTemp": 23.4,
+   "MaxTemp": 25.1,
    "Rainfall": 0.0,
-   "WindGustSpeed": 35.0,
-   "WindGustDir": "E",
+   "WindGustSpeed": 37.0,
+   "WindGustDir": "SE",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T10:30:00+08:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T11:20:00+08:00",
+   "age_min": 7
   },
   "Portland": {
    "Location": "Portland",
    "MinTemp": 19.4,
-   "MaxTemp": 38.9,
+   "MaxTemp": 39.2,
    "Rainfall": 0.0,
    "WindGustSpeed": 65.0,
    "WindGustDir": "N",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Richmond": {
    "Location": "Richmond",
    "MinTemp": 15.9,
-   "MaxTemp": 34.1,
+   "MaxTemp": 35.2,
    "Rainfall": 0.0,
-   "WindGustSpeed": 19.0,
-   "WindGustDir": "ENE",
+   "WindGustSpeed": 20.0,
+   "WindGustDir": "NE",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Sale": {
    "Location": "Sale",
@@ -408,21 +408,21 @@
    "WindGustSpeed": 41.0,
    "WindGustDir": "NW",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "SalmonGums": {
    "Location": "SalmonGums",
    "MinTemp": 8.5,
-   "MaxTemp": 20.2,
+   "MaxTemp": 21.2,
    "Rainfall": 2.8,
    "WindGustSpeed": 39.0,
    "WindGustDir": "S",
    "RainToday": "Yes",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T10:30:00+08:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T11:20:00+08:00",
+   "age_min": 7
   },
   "Sydney": {
    "Location": "Sydney",
@@ -432,21 +432,21 @@
    "WindGustSpeed": null,
    "WindGustDir": null,
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "SydneyAirport": {
    "Location": "SydneyAirport",
    "MinTemp": 19.5,
-   "MaxTemp": 29.2,
+   "MaxTemp": 29.6,
    "Rainfall": 0.0,
-   "WindGustSpeed": 37.0,
+   "WindGustSpeed": 41.0,
    "WindGustDir": "NE",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Townsville": {
    "Location": "Townsville",
@@ -456,81 +456,81 @@
    "WindGustSpeed": 32.0,
    "WindGustDir": "ESE",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T12:30:00+10:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T13:20:00+10:00",
+   "age_min": 7
   },
   "Tuggeranong": {
    "Location": "Tuggeranong",
    "MinTemp": 11.9,
-   "MaxTemp": 34.5,
+   "MaxTemp": 35.0,
    "Rainfall": 0.0,
    "WindGustSpeed": 33.0,
    "WindGustDir": "W",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "WaggaWagga": {
    "Location": "WaggaWagga",
    "MinTemp": 17.9,
-   "MaxTemp": 36.0,
+   "MaxTemp": 37.1,
    "Rainfall": 0.0,
    "WindGustSpeed": 26.0,
-   "WindGustDir": "NNE",
+   "WindGustDir": "NNW",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Walpole": {
    "Location": "Walpole",
    "MinTemp": 12.4,
    "MaxTemp": 20.8,
    "Rainfall": 0.0,
-   "WindGustSpeed": 28.0,
-   "WindGustDir": "SSW",
+   "WindGustSpeed": 32.0,
+   "WindGustDir": "SE",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T10:30:00+08:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T11:20:00+08:00",
+   "age_min": 7
   },
   "Williamtown": {
    "Location": "Williamtown",
    "MinTemp": 15.5,
-   "MaxTemp": 32.8,
+   "MaxTemp": 33.0,
    "Rainfall": 0.0,
-   "WindGustSpeed": 22.0,
-   "WindGustDir": "WNW",
+   "WindGustSpeed": 33.0,
+   "WindGustDir": "ESE",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:30:00+11:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T14:20:00+11:00",
+   "age_min": 7
   },
   "Witchcliffe": {
    "Location": "Witchcliffe",
    "MinTemp": 10.4,
    "MaxTemp": 21.2,
    "Rainfall": 0.0,
-   "WindGustSpeed": 30.0,
-   "WindGustDir": "ESE",
+   "WindGustSpeed": 32.0,
+   "WindGustDir": "SE",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T10:30:00+08:00",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T11:20:00+08:00",
+   "age_min": 7
   },
   "Woomera": {
    "Location": "Woomera",
    "MinTemp": 28.5,
-   "MaxTemp": 40.8,
+   "MaxTemp": 41.1,
    "Rainfall": 0.0,
    "WindGustSpeed": 61.0,
    "WindGustDir": "N",
    "RainToday": "No",
-   "observed_utc": "2026-12-22T02:30:00+00:00",
-   "observed_local": "2026-12-22T13:00:00+10:30",
-   "age_min": 8
+   "observed_utc": "2026-12-22T03:20:00+00:00",
+   "observed_local": "2026-12-22T13:50:00+10:30",
+   "age_min": 7
   }
  }
 }
